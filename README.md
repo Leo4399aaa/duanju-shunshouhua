@@ -16,7 +16,7 @@
 
 ## 安装
 
-1. 下载 [apk/短剧顺手滑-v1.2.apk](apk/短剧顺手滑-v1.2.apk)
+1. 下载 [duanju-shunshouhua-v1.2.apk](apk/duanju-shunshouhua-v1.2.apk)，或从 [Releases](https://github.com/Leo4399aaa/duanju-shunshouhua/releases/latest) 下载
 2. 传到手机安装（如提示，请允许安装未知来源应用）
 3. 打开 App →「去开启无障碍服务」→ 开启「短剧顺手滑」
 4. 打开红果短剧，正常看剧即可
