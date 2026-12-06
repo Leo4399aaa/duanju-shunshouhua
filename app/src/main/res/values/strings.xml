@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">短剧顺手滑</string>
+    <string name="service_label">短剧顺手滑</string>
+    <string name="service_description">识别红果短剧广告：出现「广告」或「上滑继续观看」立即上滑；出现「X秒后可继续上滑」等倒计时结束再上滑。仅在白名单应用内生效。</string>
+    <string name="tile_label">短剧顺手滑</string>
+</resources>
